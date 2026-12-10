@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nhóm 6 – Tôn Hoa Sen | Đồ án Kỹ năng mềm (26C10 – FIT@HCMUS)</title>
+  <link rel="icon" type="image/png" href="assets/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#top" class="brand">
+        <img src="assets/logo.png" alt="Logo Nhóm 6 Tôn Hoa Sen" class="brand-logo">
+        <div class="brand-text">
+          <span class="brand-title">Tôn Hoa Sen</span>
+          <span class="brand-sub">Nhóm 06 • KNM 26C10</span>
+        </div>
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Mở menu">☰</button>
+      <nav class="nav-links" id="navLinks">
+        <a href="#gioi-thieu">Giới thiệu</a>
+        <a href="#thanh-vien">Thành viên</a>
+        <a href="#hop-dong">Hợp đồng nhóm</a>
+        <a href="#boardgame">Đồ án Board Game</a>
+        <a href="#xay-cau">Xây cầu</a>
+        <a href="#tha-trung">Thả trứng</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="top" class="hero">
+    <div class="container hero-grid">
+      <div class="hero-content" id="gioi-thieu">
+        <span class="hero-badge">Môn Kỹ năng mềm • Lớp 26C10 • FIT@HCMUS</span>
+        <h1>NHÓM 6 – TÔN HOA SEN</h1>
+        <p class="hero-desc">
+          Website chính thức tổng hợp thông tin thành viên, hợp đồng làm việc nhóm, <strong>Đồ án cuối kỳ Board Game “Giải cứu thành phố Ú”</strong> cùng 2 hoạt động thực hành trên lớp: <strong>Xây cầu bằng giấy</strong> và <strong>Thử thách Thả trứng</strong>.
+        </p>
+        <div class="hero-actions">
+          <a href="#boardgame" class="btn btn-primary">Xem Đồ án Board Game</a>
+          <a href="#thanh-vien" class="btn btn-outline">Gặp gỡ 5 thành viên</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat">
+            <strong>05</strong>
+            <span>Thành viên</span>
+          </div>
+          <div class="stat">
+            <strong>01</strong>
+            <span>Đồ án Board Game</span>
+          </div>
+          <div class="stat">
+            <strong>02</strong>
+            <span>Hoạt động thực hành</span>
+          </div>
+          <div class="stat">
+            <strong>21/10/2026</strong>
+            <span>Ngày thành lập</span>
+          </div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="logo-showcase">
+          <img src="assets/logo.png" alt="Logo chính thức Nhóm 6 – Tôn Hoa Sen">
+          <p class="logo-caption">Logo chính thức của Nhóm 06 – Tôn Hoa Sen</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 1: Members -->
+  <section id="thanh-vien" class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Mục 01 • Thông tin & Hình ảnh thành viên</span>
+        <h2>Thành viên Nhóm 6 – Tôn Hoa Sen</h2>
+        <p class="section-lead">Bấm vào nút <strong>“Xem chi tiết”</strong> ở mỗi thẻ để xem hồ sơ đầy đủ của từng thành viên.</p>
+      </div>
+
+      <div class="members-grid">
+        <article class="member-card leader">
+          <div class="member-photo-wrap">
+            <img src="assets/member-khai.jpg" alt="Phạm Nguyên Khải" class="member-photo">
+            <span class="role-badge">Nhóm trưởng</span>
+          </div>
+          <div class="member-info">
+            <h3>Phạm Nguyên Khải</h3>
+            <p class="member-id">MSSV: 26127193</p>
+            <p class="member-email">pnkhai2630@clc.fitus.edu.vn</p>
+            <p class="member-role-short">Điều phối nhóm, lập biên bản & kiểm soát tiến độ.</p>
+            <button class="btn btn-sm member-detail-btn" data-member="khai">Xem chi tiết</button>
+          </div>
+        </article>
+
+        <article class="member-card">
+          <div class="member-photo-wrap">
+            <img src="assets/member-phu.jpg" alt="Đào Trọng Phú" class="member-photo">
+            <span class="role-badge secondary">Thành viên</span>
+          </div>
+          <div class="member-info">
+            <h3>Đào Trọng Phú</h3>
+            <p class="member-id">MSSV: 26127355</p>
+            <p class="member-email">dtphu2614@clc.fitus.edu.vn</p>
+            <p class="member-role-short">Thiết kế website nhóm, thi công & viết báo cáo.</p>
+            <button class="btn btn-sm member-detail-btn" data-member="phu">Xem chi tiết</button>
+          </div>
+        </article>
+
+        <article class="member-card">
+          <div class="member-photo-wrap">
+            <img src="assets/member-bao.jpg" alt="Nguyễn Gia Bảo" class="member-photo">
+            <span class="role-badge secondary">Thành viên</span>
+          </div>
+          <div class="member-info">
+            <h3>Nguyễn Gia Bảo</h3>
+            <p class="member-id">MSSV: 26127518</p>
+            <p class="member-email">ngbao2613@clc.fitus.edu.vn</p>
+            <p class="member-role-short">Xây dựng nội dung, ý tưởng & phối hợp thực hiện.</p>
+            <button class="btn btn-sm member-detail-btn" data-member="bao">Xem chi tiết</button>
+          </div>
+        </article>
+
+        <article class="member-card">
+          <div class="member-photo-wrap">
+            <img src="assets/member-huy.jpg" alt="Đoàn Gia Huy" class="member-photo">
+            <span class="role-badge secondary">Thành viên</span>
+          </div>
+          <div class="member-info">
+            <h3>Đoàn Gia Huy</h3>
+            <p class="member-id">MSSV: 26127162</p>
+            <p class="member-email">dghuy2632@clc.fitus.edu.vn</p>
+            <p class="member-role-short">Phát triển ý tưởng thiết kế & thi công sản phẩm.</p>
+            <button class="btn btn-sm member-detail-btn" data-member="huy">Xem chi tiết</button>
+          </div>
+        </article>
+
+        <article class="member-card">
+          <div class="member-photo-wrap">
+            <img src="assets/member-thuc.jpg" alt="Đỗ Văn Thức" class="member-photo">
+            <span class="role-badge secondary">Thành viên</span>
+          </div>
+          <div class="member-info">
+            <h3>Đỗ Văn Thức</h3>
+            <p class="member-id">MSSV: 26127445</p>
+            <p class="member-email">dvthuc2627@clc.fitus.edu.vn</p>
+            <p class="member-role-short">Hỗ trợ gia công, kiểm thử & hoàn thiện đồ án.</p>
+            <button class="btn btn-sm member-detail-btn" data-member="thuc">Xem chi tiết</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 2: Team Contract & Rules -->
+  <section id="hop-dong" class="section section-alt">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Mục 02 • Biên bản thành lập nhóm (21/10/2026)</span>
+        <h2>Hợp đồng thành lập, Quy tắc & Kế hoạch giao tiếp</h2>
+        <p class="section-lead">Toàn bộ nguyên tắc làm việc, lịch họp, quy tắc thưởng phạt và tiêu chí đánh giá đồng đẳng đã được cả 5 thành viên thống nhất.</p>
+      </div>
+
+      <div class="cards-grid cols-3">
+        <div class="info-card">
+          <h3>✅ Những điều PHẢI làm</h3>
+          <ul>
+            <li>Đóng góp ít nhất một nhiệm vụ trong nhóm.</li>
+            <li>Tôn trọng tất cả các thành viên khác.</li>
+            <li>Hoàn thành và báo cáo công việc đúng hạn.</li>
+          </ul>
+        </div>
+        <div class="info-card">
+          <h3>💡 Những điều NÊN làm</h3>
+          <ul>
+            <li>Hoàn thành công việc sớm hơn hạn nộp.</li>
+            <li>Đưa ra ít nhất 1 ý kiến đóng góp trong mỗi buổi họp.</li>
+            <li>Mua bánh cho mọi người cùng ăn để gắn kết nhóm.</li>
+            <li>Chủ động nhắc nhở các thành viên khác đúng hạn.</li>
+          </ul>
+        </div>
+        <div class="info-card danger-card">
+          <h3>⛔ Những điều KHÔNG ĐƯỢC làm</h3>
+          <ul>
+            <li>Cấm sử dụng lời nói không lành mạnh.</li>
+            <li>Không trễ hạn nộp công việc quá 3 lần.</li>
+            <li>Không được dùng AI mà chưa hỏi qua ý kiến của cả nhóm.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="cards-grid cols-2 mt-lg">
+        <div class="info-card">
+          <h3>💬 Kế hoạch giao tiếp & Họp nhóm</h3>
+          <ul>
+            <li><strong>Gặp mặt trực tiếp:</strong> Tại Trường ĐH Khoa học Tự nhiên, ĐHQG-HCM.</li>
+            <li><strong>Họp trực tuyến:</strong> Online meeting qua <strong>Discord</strong>.</li>
+            <li><strong>Trao đổi hằng ngày:</strong> Nhắn tin trên nhóm <strong>Messenger</strong> và <strong>Discord</strong>.</li>
+            <li><strong>Tần suất & thời lượng:</strong> Họp ít nhất <strong>1 lần/tuần</strong>, thời gian làm việc tối thiểu <strong>1 tiếng/buổi</strong>.</li>
+          </ul>
+        </div>
+
+        <div class="info-card">
+          <h3>🏆 Quy tắc Thưởng – Phạt & Tiêu chí chấm điểm</h3>
+          <ul>
+            <li><strong>Thưởng:</strong> Cả nhóm được ăn bánh <strong>Waffle</strong> khi đạt điểm cao trong các bài tập.</li>
+            <li><strong>Phạt:</strong> Trễ hạn quá 2 ngày sẽ bị trừ điểm theo khối lượng công việc; lời nói không đúng mực nhắc tối đa 3 lần, sau đó trừ điểm.</li>
+            <li><strong>Tiêu chí đánh giá đồng đẳng (thang 10, trung bình từ 4 thành viên khác):</strong></li>
+          </ul>
+          <div class="criteria-bars">
+            <div class="bar-item"><span>Sự chuyên cần</span><strong>45%</strong></div>
+            <div class="bar-item"><span>Thái độ làm việc</span><strong>35%</strong></div>
+            <div class="bar-item"><span>Chất lượng công việc</span><strong>10%</strong></div>
+            <div class="bar-item"><span>Tính sáng tạo</span><strong>10%</strong></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="doc-download">
+        <a href="assets/bien-ban-thanh-lap-nhom.pdf" target="_blank" class="btn btn-primary">📄 Xem bản PDF đầy đủ – Biên bản thành lập nhóm</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 3: Main Project - Board Game -->
+  <section id="boardgame" class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag tag-eco">Mục 03 • Đồ án cuối kỳ môn Kỹ năng mềm</span>
+        <h2>Board Game: “Giải cứu thành phố Ú”</h2>
+        <p class="section-lead">
+          Sản phẩm sáng tạo chủ đề <strong>Môi trường</strong> dành cho <strong>2–6 người chơi</strong> với thông điệp: <em>“Rút một lá bài. Làm một việc xanh. Trồng thêm cây, Trái Đất thêm xanh!”</em>
+        </p>
+      </div>
+
+      <div class="project-banner">
+        <div class="project-highlights">
+          <div class="highlight-item">
+            <h4>🌱 Chủ đề & Thông điệp</h4>
+            <p>Khói bụi phủ đường phố, rác nhựa trôi xuống kênh — trò chơi giúp người chơi nhận thức vấn đề môi trường và chuyển hóa thành hành động xanh ngay sau ván chơi: <strong>gom giấy cũ của lớp để tái chế</strong> và <strong>mang bình nước riêng để bớt chai nhựa dùng một lần</strong>.</p>
+          </div>
+          <div class="highlight-item">
+            <h4>🎲 Sản phẩm Prototype</h4>
+            <p>Bàn chơi và bộ thẻ bài được cả 5 thành viên Nhóm 6 – Tôn Hoa Sen tự tay thiết kế, vẽ màu và hoàn thiện thủ công, kết hợp video giới thiệu trực quan và poster truyền thông.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="media-showcase-grid">
+        <div class="media-card">
+          <div class="media-card-head">
+            <h3>🎬 Video giới thiệu Đồ án</h3>
+            <a href="https://www.youtube.com/watch?v=YkuRRt5b--w" target="_blank" rel="noopener" class="text-link">Mở trên YouTube ↗</a>
+          </div>
+          <div class="video-frame">
+            <iframe
+              src="https://www.youtube.com/embed/YkuRRt5b--w"
+              title="Video Đồ án Board Game - Giải cứu thành phố Ú - Nhóm 6 Tôn Hoa Sen"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              allowfullscreen>
+            </iframe>
+          </div>
+          <p class="media-caption">Video trình bày ý tưởng, bàn chơi prototype và thông điệp bảo vệ môi trường của Nhóm 6.</p>
+        </div>
+
+        <div class="media-card">
+          <div class="media-card-head">
+            <h3>🖼️ Poster sản phẩm</h3>
+            <a href="assets/poster.pdf" target="_blank" class="text-link">Tải Poster PDF ↗</a>
+          </div>
+          <div class="poster-wrap">
+            <img src="assets/poster.png" alt="Poster Board Game Giải cứu thành phố Ú" class="zoomable poster-img">
+          </div>
+          <p class="media-caption">Bấm trực tiếp vào poster để phóng to xem chi tiết.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 4: Activity 1 - Bridge Building -->
+  <section id="xay-cau" class="section section-alt">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Mục 04 • Hoạt động thực hành 01</span>
+        <div class="title-with-status">
+          <h2>Thử thách Xây cầu bằng giấy (Bridge Building)</h2>
+          <span class="status-pill status-warn">Kết quả: Giữ tĩnh được, chưa lăn qua hết cầu</span>
+        </div>
+        <p class="section-lead">
+          Thử thách làm việc nhóm yêu cầu sử dụng vật liệu giới hạn (<strong>giấy báo và băng keo</strong>) để thiết kế và thi công một cây cầu chịu lực sao cho chai nước có thể nằm vững và lăn qua trọn vẹn chiều dài mặt cầu.
+        </p>
+      </div>
+
+      <div class="cards-grid cols-3">
+        <div class="info-card">
+          <h3>📐 Ý tưởng & Quá trình thực hiện</h3>
+          <ul>
+            <li>Phác thảo ý tưởng trên giấy trước khi thi công để cả nhóm thống nhất kích thước.</li>
+            <li>Chọn mô hình <strong>cầu dầm cơ bản</strong> kết hợp chân cầu hình nón cụt quấn băng keo cố định.</li>
+            <li>Phân chia đo đạc, cắt giấy, quấn băng keo cố định chân cầu và liên tục chỉnh sửa khi thử tải.</li>
+          </ul>
+        </div>
+        <div class="info-card">
+          <h3>📊 Kết quả thực nghiệm</h3>
+          <ul>
+            <li><strong>Điểm đạt được:</strong> Cây cầu chịu được tải trọng tĩnh — giữ chai nước nằm yên ổn định trên phần giữa cầu.</li>
+            <li><strong>Điểm chưa đạt:</strong> Khi đẩy chai nước lăn dọc mặt cầu, cầu không giữ vững được và làm chai nước rơi khi vừa đẩy hoặc gần cuối đường.</li>
+          </ul>
+        </div>
+        <div class="info-card">
+          <h3>🔧 Bài học & Hướng cải tiến</h3>
+          <ul>
+            <li>Tính toán và tiết kiệm tài nguyên giấy hơn để tránh để trống diện tích lớn dưới mặt cầu không có chân chống đỡ do hết giấy.</li>
+            <li>Chuyển sang thiết kế <strong>chân cầu hình trụ</strong> thay vì hình nón cụt để tăng độ vững chắc.</li>
+          </ul>
+        </div>
+      </div>
+
+      <h3 class="sub-heading">Hình ảnh thực tế – Hoạt động Xây cầu</h3>
+      <div class="gallery-3">
+        <figure class="photo-card">
+          <img src="assets/bridge-top.jpg" alt="Góc nhìn từ trên xuống mặt cầu giấy" class="zoomable">
+          <figcaption>Góc nhìn từ trên xuống mặt cầu</figcaption>
+        </figure>
+        <figure class="photo-card">
+          <img src="assets/bridge-left.jpg" alt="Góc nhìn từ bên trái kết cấu chân cầu" class="zoomable">
+          <figcaption>Góc nhìn bên trái kết cấu chân cầu</figcaption>
+        </figure>
+        <figure class="photo-card">
+          <img src="assets/bridge-right.jpg" alt="Góc nhìn từ bên phải cây cầu và thành viên nhóm" class="zoomable">
+          <figcaption>Góc nhìn bên phải và thành viên nhóm</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 5: Activity 2 - Egg Drop -->
+  <section id="tha-trung" class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag tag-pink">Mục 05 • Hoạt động thực hành 02</span>
+        <div class="title-with-status">
+          <h2>Thử thách Thả trứng (Egg Drop Challenge)</h2>
+          <span class="status-pill status-fail">Kết quả: Trứng bị nứt vỡ (chảy lòng trắng)</span>
+        </div>
+        <p class="section-lead">
+          Thử thách chế tạo cấu trúc bảo vệ quả trứng sống rơi tự do từ trên cao chỉ bằng vật tư giới hạn là <strong>ống hút nhựa và băng keo</strong>, rèn luyện kỹ năng điều phối thời gian, phân công chuyên môn hóa và kiểm chứng thực nghiệm.
+        </p>
+      </div>
+
+      <div class="cards-grid cols-3">
+        <div class="info-card">
+          <h3>⚙️ Phân công dây chuyền chuyên môn hóa</h3>
+          <ul>
+            <li><strong>Điều phối & Kiểm soát thời gian:</strong> Nhóm trưởng Phạm Nguyên Khải định hướng ý tưởng và theo sát đồng hồ đếm ngược.</li>
+            <li><strong>Thực thi nhịp nhàng:</strong> Đo cắt ống hút → Lồng ghép 2 ống làm thanh khung → Dựng khối chóp có khoang trứng ở tâm → Quấn băng keo gia cố khớp nối.</li>
+          </ul>
+        </div>
+        <div class="info-card">
+          <h3>🔍 Kết quả & Nguyên nhân kỹ thuật</h3>
+          <ul>
+            <li><strong>Kết quả:</strong> Khi tiếp đất, kết cấu không triệt tiêu hết lực va đập khiến quả trứng bị nứt vỡ, chảy lòng trắng.</li>
+            <li><strong>Nguyên nhân:</strong> Chân ống hút quá dài gây uốn gập (<em>buckling</em>) khi chịu nén; lồng trứng va chạm trực tiếp xuống sàn; thiếu lớp đệm đàn hồi (<em>crumple zone</em>) ôm sát trứng.</li>
+          </ul>
+        </div>
+        <div class="info-card">
+          <h3>🚀 Đề xuất cải tiến nếu làm lại</h3>
+          <ul>
+            <li><strong>Rút ngắn & bó chập 2–3 ống hút</strong> làm chân trụ đặc để triệt tiêu hiện tượng uốn gập.</li>
+            <li><strong>Tạo khớp đệm đàn hồi</strong> (uốn cong lò xo/vòng cung) ở đầu chân tiếp đất.</li>
+            <li><strong>Bọc kín khoang treo trứng</strong> ở tâm bằng mạng băng keo để cách ly va chạm.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="lessons-box">
+        <h3>🌟 4 Bài học cốt lõi rút ra sau hoạt động</h3>
+        <div class="lessons-grid">
+          <div class="lesson-item"><strong>1. Lý thuyết cần kiểm chứng thực nghiệm:</strong> Vật liệu thực chịu trọng lực và biến dạng khác với bản phác thảo trên giấy.</div>
+          <div class="lesson-item"><strong>2. Quản trị nguồn lực & deadline:</strong> Tập trung vật tư hữu hạn vào phần trọng yếu nhất thay vì phân tán.</div>
+          <div class="lesson-item"><strong>3. Phối hợp chuyên môn hóa:</strong> Mỗi cá nhân hoàn thành tốt mắt xích của mình tạo nên sức mạnh tập thể.</div>
+          <div class="lesson-item"><strong>4. Tư duy học hỏi từ thất bại (Growth Mindset):</strong> Nhìn rõ điểm yếu kỹ thuật để cải tiến tốt hơn ở lần sau.</div>
+        </div>
+      </div>
+
+      <h3 class="sub-heading">Hình ảnh mô hình & Video kết quả thả trứng</h3>
+      <div class="media-showcase-grid">
+        <figure class="media-card">
+          <div class="media-card-head">
+            <h3>📸 Mô hình & Bản phác thảo trên giấy</h3>
+          </div>
+          <img src="assets/egg-structure.png" alt="Mô hình cấu trúc bảo vệ trứng bằng ống hút và băng keo" class="zoomable egg-img">
+          <figcaption class="media-caption">Cấu trúc bảo vệ trứng bằng ống hút & băng keo đặt cạnh bản vẽ phác thảo của Nhóm 6.</figcaption>
+        </figure>
+
+        <div class="media-card">
+          <div class="media-card-head">
+            <h3>🎥 Video kết quả thả trứng thực tế</h3>
+          </div>
+          <video controls preload="metadata" class="local-video">
+            <source src="assets/egg-result.mp4" type="video/mp4">
+            Trình duyệt của bạn không hỗ trợ phát video HTML5.
+          </video>
+          <p class="media-caption">Ghi lại khoảnh khắc thả trứng và kiểm tra kết quả trực tiếp trên lớp.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="assets/logo.png" alt="Logo Nhóm 6" class="footer-logo">
+        <div>
+          <strong>Nhóm 6 – Tôn Hoa Sen</strong>
+          <p>Môn Kỹ năng mềm • Lớp 26C10 • Khoa Công nghệ Thông tin – Trường ĐH Khoa học Tự nhiên, ĐHQG-HCM</p>
+        </div>
+      </div>
+      <a href="#top" class="back-top">↑ Lên đầu trang</a>
+    </div>
+  </footer>
+
+  <!-- Member Detail Modal -->
+  <div class="modal-backdrop" id="memberModal" hidden>
+    <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="modalName">
+      <button class="modal-close" id="modalClose" aria-label="Đóng">✕</button>
+      <div class="modal-body">
+        <img id="modalPhoto" src="" alt="" class="modal-photo">
+        <div class="modal-info">
+          <span id="modalRole" class="role-badge"></span>
+          <h3 id="modalName"></h3>
+          <p id="modalMssv" class="modal-meta"></p>
+          <p id="modalEmail" class="modal-meta"></p>
+          <p id="modalBio" class="modal-desc"></p>
+          <div class="modal-contrib">
+            <h4>Đóng góp nổi bật trong nhóm</h4>
+            <ul id="modalTasks"></ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Image Lightbox -->
+  <div class="lightbox" id="lightbox" hidden>
+    <button class="lightbox-close" id="lightboxClose" aria-label="Đóng ảnh">✕</button>
+    <img id="lightboxImg" src="" alt="">
+    <p id="lightboxCaption"></p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
